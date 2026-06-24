@@ -1,0 +1,282 @@
+[
+  {
+    "id": "lemon-herb-chicken",
+    "name": "Lemon Herb Chicken with Rice",
+    "description": "Pan-fried chicken thighs with lemon, garlic and herbs, served with steamed rice",
+    "ingredients": ["chicken", "lemon", "garlic", "parsley", "rice"],
+    "tags": ["meat", "gluten-free"]
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "name": "Spaghetti Bolognese",
+    "description": "Classic beef mince ragu with tomatoes and spaghetti",
+    "ingredients": ["beef mince", "spaghetti", "tomatoes", "onion", "garlic", "carrot"],
+    "tags": ["meat", "pasta"]
+  },
+  {
+    "id": "chicken-stir-fry",
+    "name": "Chicken Stir Fry",
+    "description": "Quick chicken and vegetable stir fry with soy sauce and noodles",
+    "ingredients": ["chicken", "noodles", "broccoli", "soy sauce", "garlic", "ginger", "spring onion"],
+    "tags": ["meat", "asian"]
+  },
+  {
+    "id": "veggie-curry",
+    "name": "Vegetable Curry",
+    "description": "Warming curry with chickpeas, spinach and coconut milk",
+    "ingredients": ["chickpeas", "spinach", "coconut milk", "tomatoes", "onion", "garlic", "ginger"],
+    "tags": ["vegetarian", "vegan", "gluten-free"]
+  },
+  {
+    "id": "salmon-traybake",
+    "name": "Salmon Traybake",
+    "description": "Roasted salmon fillets with new potatoes and seasonal vegetables",
+    "ingredients": ["salmon", "potatoes", "lemon", "garlic", "cherry tomatoes", "courgette"],
+    "tags": ["fish", "gluten-free"]
+  },
+  {
+    "id": "chicken-caesar-salad",
+    "name": "Chicken Caesar Salad",
+    "description": "Grilled chicken with romaine, parmesan and a simple Caesar dressing",
+    "ingredients": ["chicken", "romaine", "parmesan", "lemon", "garlic", "egg"],
+    "tags": ["meat", "salad"]
+  },
+  {
+    "id": "mushroom-risotto",
+    "name": "Mushroom Risotto",
+    "description": "Creamy arborio rice with mushrooms, white wine and parmesan",
+    "ingredients": ["arborio rice", "mushrooms", "parmesan", "onion", "garlic", "white wine"],
+    "tags": ["vegetarian", "gluten-free"]
+  },
+  {
+    "id": "beef-tacos",
+    "name": "Beef Tacos",
+    "description": "Spiced beef mince in soft tacos with avocado, tomato and sour cream",
+    "ingredients": ["beef mince", "tortillas", "avocado", "tomatoes", "sour cream", "onion", "lime"],
+    "tags": ["meat"]
+  },
+  {
+    "id": "tomato-pasta",
+    "name": "Tomato and Basil Pasta",
+    "description": "Simple pasta with a fresh tomato and basil sauce",
+    "ingredients": ["pasta", "tomatoes", "basil", "garlic", "parmesan"],
+    "tags": ["vegetarian", "pasta"]
+  },
+  {
+    "id": "prawn-stir-fry",
+    "name": "Prawn and Noodle Stir Fry",
+    "description": "Prawns with egg noodles, spring onion, ginger and soy",
+    "ingredients": ["prawns", "noodles", "spring onion", "ginger", "garlic", "soy sauce", "lime"],
+    "tags": ["fish", "asian"]
+  },
+  {
+    "id": "frittata",
+    "name": "Frittata",
+    "description": "Baked egg frittata with whatever vegetables and cheese you have",
+    "ingredients": ["eggs", "feta", "spinach", "onion", "cherry tomatoes", "parsley"],
+    "tags": ["vegetarian", "gluten-free"]
+  },
+  {
+    "id": "chicken-soup",
+    "name": "Chicken and Vegetable Soup",
+    "description": "Simple broth-based soup with chicken, carrot, celery and parsley",
+    "ingredients": ["chicken", "carrot", "celery", "onion", "parsley", "garlic"],
+    "tags": ["meat", "gluten-free"]
+  },
+  {
+    "id": "greek-salad-chicken",
+    "name": "Greek Salad with Grilled Chicken",
+    "description": "Grilled chicken over cucumber, tomato, olives and feta",
+    "ingredients": ["chicken", "cucumber", "tomatoes", "feta", "olives", "red onion", "lemon"],
+    "tags": ["meat", "gluten-free", "salad"]
+  },
+  {
+    "id": "feta-chickpea-salad",
+    "name": "Chickpea and Feta Salad",
+    "description": "Hearty salad with chickpeas, feta, cucumber and herbs",
+    "ingredients": ["chickpeas", "feta", "cucumber", "parsley", "lemon", "red onion"],
+    "tags": ["vegetarian", "gluten-free", "salad"]
+  },
+  {
+    "id": "pesto-pasta",
+    "name": "Pesto Pasta with Cherry Tomatoes",
+    "description": "Pasta tossed with pesto, cherry tomatoes and parmesan",
+    "ingredients": ["pasta", "basil", "parmesan", "cherry tomatoes", "garlic"],
+    "tags": ["vegetarian", "pasta"]
+  },
+  {
+    "id": "lamb-chops",
+    "name": "Lamb Chops with Roasted Veg",
+    "description": "Pan-fried lamb chops with rosemary, served with roasted root vegetables",
+    "ingredients": ["lamb", "rosemary", "garlic", "carrot", "parsnip", "lemon"],
+    "tags": ["meat", "gluten-free"]
+  },
+  {
+    "id": "fish-tacos",
+    "name": "Fish Tacos",
+    "description": "Crispy white fish in tortillas with slaw, lime and coriander",
+    "ingredients": ["white fish", "tortillas", "cabbage", "lime", "coriander", "avocado"],
+    "tags": ["fish"]
+  },
+  {
+    "id": "shakshuka",
+    "name": "Shakshuka",
+    "description": "Eggs poached in a spiced tomato and pepper sauce",
+    "ingredients": ["eggs", "tomatoes", "peppers", "onion", "garlic", "parsley"],
+    "tags": ["vegetarian", "gluten-free"]
+  },
+  {
+    "id": "chicken-fajitas",
+    "name": "Chicken Fajitas",
+    "description": "Spiced chicken strips with peppers and onion in warm tortillas",
+    "ingredients": ["chicken", "peppers", "onion", "tortillas", "lime", "coriander", "sour cream"],
+    "tags": ["meat"]
+  },
+  {
+    "id": "tuna-pasta-bake",
+    "name": "Tuna Pasta Bake",
+    "description": "Comforting pasta bake with tuna, sweetcorn and a cheesy sauce",
+    "ingredients": ["pasta", "tuna", "sweetcorn", "cheddar", "onion"],
+    "tags": ["fish", "pasta"]
+  },
+  {
+    "id": "sausage-traybake",
+    "name": "Sausage Traybake",
+    "description": "Roasted sausages with potatoes, peppers and onion",
+    "ingredients": ["sausages", "potatoes", "peppers", "onion", "garlic"],
+    "tags": ["meat", "gluten-free"]
+  },
+  {
+    "id": "dahl",
+    "name": "Red Lentil Dahl",
+    "description": "Warming spiced red lentils with coconut milk and coriander",
+    "ingredients": ["red lentils", "coconut milk", "tomatoes", "onion", "garlic", "ginger", "coriander"],
+    "tags": ["vegetarian", "vegan", "gluten-free"]
+  },
+  {
+    "id": "nicoise-salad",
+    "name": "Niçoise Salad",
+    "description": "Tuna, green beans, egg, olives and new potatoes with a simple dressing",
+    "ingredients": ["tuna", "eggs", "green beans", "potatoes", "olives", "lemon"],
+    "tags": ["fish", "gluten-free", "salad"]
+  },
+  {
+    "id": "beef-stew",
+    "name": "Beef Stew",
+    "description": "Slow-cooked beef with root vegetables and a rich gravy",
+    "ingredients": ["beef", "carrot", "onion", "celery", "potato", "garlic", "parsley"],
+    "tags": ["meat", "gluten-free"]
+  },
+  {
+    "id": "halloumi-wrap",
+    "name": "Halloumi and Roasted Veg Wraps",
+    "description": "Grilled halloumi with roasted peppers and hummus in a flatbread",
+    "ingredients": ["halloumi", "peppers", "flatbread", "hummus", "spinach", "lemon"],
+    "tags": ["vegetarian"]
+  },
+  {
+    "id": "prawn-curry",
+    "name": "Prawn Curry",
+    "description": "Prawns in a coconut and tomato curry sauce with rice",
+    "ingredients": ["prawns", "coconut milk", "tomatoes", "onion", "garlic", "ginger", "rice", "coriander"],
+    "tags": ["fish", "gluten-free"]
+  },
+  {
+    "id": "baked-potato",
+    "name": "Loaded Baked Potatoes",
+    "description": "Jacket potatoes with sour cream, cheddar, spring onion and bacon",
+    "ingredients": ["potatoes", "cheddar", "sour cream", "spring onion", "bacon"],
+    "tags": ["meat", "gluten-free"]
+  },
+  {
+    "id": "meatballs-tomato",
+    "name": "Meatballs in Tomato Sauce",
+    "description": "Beef meatballs simmered in a simple tomato sauce with pasta or bread",
+    "ingredients": ["beef mince", "tomatoes", "garlic", "onion", "parsley", "parmesan"],
+    "tags": ["meat", "pasta"]
+  },
+  {
+    "id": "courgette-pasta",
+    "name": "Courgette and Lemon Pasta",
+    "description": "Pasta with grated courgette, lemon zest, parmesan and basil",
+    "ingredients": ["pasta", "courgette", "lemon", "parmesan", "basil", "garlic"],
+    "tags": ["vegetarian", "pasta"]
+  },
+  {
+    "id": "chicken-traybake",
+    "name": "Chicken and Vegetable Traybake",
+    "description": "Roast chicken thighs with seasonal veg, garlic and herbs",
+    "ingredients": ["chicken", "potatoes", "courgette", "cherry tomatoes", "garlic", "lemon", "rosemary"],
+    "tags": ["meat", "gluten-free"]
+  },
+  {
+    "id": "smoked-salmon-pasta",
+    "name": "Smoked Salmon Pasta",
+    "description": "Pasta with smoked salmon, crème fraîche, lemon and dill",
+    "ingredients": ["pasta", "smoked salmon", "creme fraiche", "lemon", "dill", "spring onion"],
+    "tags": ["fish", "pasta"]
+  },
+  {
+    "id": "omelette",
+    "name": "Herb Omelette",
+    "description": "Simple folded omelette with fresh herbs, cheese and whatever's in the fridge",
+    "ingredients": ["eggs", "parsley", "cheddar", "spring onion", "cherry tomatoes"],
+    "tags": ["vegetarian", "gluten-free"]
+  },
+  {
+    "id": "lamb-kofta",
+    "name": "Lamb Kofta with Flatbread",
+    "description": "Spiced lamb kofta with yoghurt, cucumber and flatbread",
+    "ingredients": ["lamb mince", "flatbread", "yoghurt", "cucumber", "parsley", "lemon", "garlic"],
+    "tags": ["meat"]
+  },
+  {
+    "id": "butternut-soup",
+    "name": "Butternut Squash Soup",
+    "description": "Roasted butternut squash blended with garlic, onion and a little cream",
+    "ingredients": ["butternut squash", "onion", "garlic", "cream", "parsley"],
+    "tags": ["vegetarian", "gluten-free"]
+  },
+  {
+    "id": "fish-pie",
+    "name": "Simple Fish Pie",
+    "description": "White fish and prawns in a creamy sauce, topped with mashed potato",
+    "ingredients": ["white fish", "prawns", "potatoes", "cream", "parsley", "spring onion"],
+    "tags": ["fish", "gluten-free"]
+  },
+  {
+    "id": "veggie-stir-fry",
+    "name": "Vegetable Stir Fry with Tofu",
+    "description": "Crispy tofu with broccoli, spring onion and soy noodles",
+    "ingredients": ["tofu", "broccoli", "noodles", "spring onion", "garlic", "ginger", "soy sauce"],
+    "tags": ["vegetarian", "vegan", "asian"]
+  },
+  {
+    "id": "chicken-pesto-pasta",
+    "name": "Chicken Pesto Pasta",
+    "description": "Grilled chicken with pasta, pesto, cherry tomatoes and parmesan",
+    "ingredients": ["chicken", "pasta", "basil", "parmesan", "cherry tomatoes", "garlic"],
+    "tags": ["meat", "pasta"]
+  },
+  {
+    "id": "stuffed-peppers",
+    "name": "Stuffed Peppers",
+    "description": "Peppers filled with spiced rice, mince and topped with melted cheese",
+    "ingredients": ["peppers", "beef mince", "rice", "tomatoes", "onion", "garlic", "cheddar"],
+    "tags": ["meat", "gluten-free"]
+  },
+  {
+    "id": "leek-potato-soup",
+    "name": "Leek and Potato Soup",
+    "description": "Classic blended soup with leeks, potato and a swirl of cream",
+    "ingredients": ["leeks", "potatoes", "onion", "garlic", "cream", "parsley"],
+    "tags": ["vegetarian", "gluten-free"]
+  },
+  {
+    "id": "chorizo-chickpea",
+    "name": "Chorizo and Chickpea Stew",
+    "description": "Smoky chorizo with chickpeas, tomatoes and spinach",
+    "ingredients": ["chorizo", "chickpeas", "tomatoes", "spinach", "onion", "garlic", "parsley"],
+    "tags": ["meat", "gluten-free"]
+  }
+]
